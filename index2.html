@@ -1,0 +1,172 @@
+<!-- ========================= -->
+<!-- MEMORY GAME SECTION 💖 -->
+<!-- ========================= -->
+
+<section>
+
+<h2 style="
+font-size:55px;
+color:pink;
+margin-bottom:20px;
+">
+Memory Game 🎮💖
+</h2>
+
+<p style="
+font-size:22px;
+color:#ccc;
+max-width:700px;
+line-height:1.8;
+margin-bottom:50px;
+">
+Every card hides a little piece of us ✨  
+Tap them one by one, my princess 🎀
+</p>
+
+<div class="game-grid">
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">💌</div>
+
+<div class="card-back">
+Our first conversation changed everything ❤️
+</div>
+
+</div>
+</div>
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">⚽</div>
+
+<div class="card-back">
+Your smile is my favourite thing which I want to see every second 💖  
+It literally makes everything feel better, even on the worst days 🥺✨
+</div>
+
+</div>
+</div>
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">🎀</div>
+
+<div class="card-back">
+“My Princess” will always belong only to you 💖
+</div>
+
+</div>
+</div>
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">🌙</div>
+
+<div class="card-back">
+Late night talks with you feel like peace ✨
+</div>
+
+</div>
+</div>
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">🫠</div>
+
+<div class="card-back">
+“Mera Shaurya” still melts my whole heart 😭❤️
+</div>
+
+</div>
+</div>
+
+<div class="game-card" onclick="flipCard(this)">
+<div class="card-inner">
+
+<div class="card-front">♾️</div>
+
+<div class="card-back">
+One year later… and I still choose you everyday 💗
+</div>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- STYLE (ADD INSIDE <style>) -->
+<!-- ========================= -->
+
+<style>
+.game-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+width:90%;
+max-width:1000px;
+}
+
+.game-card{
+perspective:1000px;
+cursor:pointer;
+height:220px;
+}
+
+.card-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+}
+
+.game-card.flipped .card-inner{
+transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:25px;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+text-align:center;
+font-size:20px;
+line-height:1.6;
+box-shadow:0 0 20px #ff4f9a55;
+}
+
+.card-front{
+background:#ff4f9a;
+font-size:50px;
+}
+
+.card-back{
+background:#ffffff15;
+transform:rotateY(180deg);
+}
+</style>
+
+<!-- ========================= -->
+<!-- SCRIPT (ADD BEFORE </body>) -->
+<!-- ========================= -->
+
+<script>
+function flipCard(card){
+card.classList.toggle("flipped");
+}
+</script>
